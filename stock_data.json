@@ -5,19 +5,19 @@
             "Currency": "PTS"
         },
         "^GSPC": {
-            "Price": 7258.07,
+            "Price": 7046.57,
             "Currency": "PTS"
         },
         "^IXIC": {
-            "Price": 24063.38,
+            "Price": 23334.34,
             "Currency": "PTS"
         },
         "^DJI": {
-            "Price": 50735.17,
+            "Price": 49148.59,
             "Currency": "PTS"
         },
         "^SOX": {
-            "Price": 9228.14,
+            "Price": 8794.95,
             "Currency": "PTS"
         },
         "2454": {
@@ -57,51 +57,51 @@
             "Currency": "TWD"
         },
         "SPY": {
-            "Price": 724.75,
+            "Price": 703.5,
             "Currency": "USD"
         },
         "VT": {
-            "Price": 150.5,
+            "Price": 146.0,
             "Currency": "USD"
         },
         "GRAB": {
-            "Price": 2.79,
+            "Price": 2.71,
             "Currency": "USD"
         },
         "AVGO": {
-            "Price": 316.37,
+            "Price": 322.66,
             "Currency": "USD"
         },
         "GOOGL": {
-            "Price": 282.54,
+            "Price": 271.98,
             "Currency": "USD"
         },
         "NVDA": {
-            "Price": 132.82,
+            "Price": 125.57,
             "Currency": "USD"
         },
         "CRWD": {
-            "Price": 246.37,
+            "Price": 234.57,
             "Currency": "USD"
         },
         "PLTR": {
-            "Price": 188.41,
+            "Price": 180.87,
             "Currency": "USD"
         },
         "RBRK": {
-            "Price": 109.57,
+            "Price": 105.17,
             "Currency": "USD"
         }
     },
     "institutional_investors": {
         "自營商(自行買賣)": "-8.79 億",
         "自營商(避險)": "4.21 億",
-        "投信": "12.64 億",
+        "投信": "18.43 億",
         "外資及陸資(不含外資自營商)": "-82.98 億",
         "外資自營商": "0.0 億",
-        "合計": "-74.92 億"
+        "合計": "-69.14 億"
     },
     "metadata": {
-        "UpdateTime": "2026-12-10 11:00:09"
+        "UpdateTime": "2026-12-11 00:29:23"
     }
 }
