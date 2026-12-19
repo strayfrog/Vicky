@@ -5,19 +5,19 @@
             "Currency": "PTS"
         },
         "^GSPC": {
-            "Price": 7196.6,
+            "Price": 7301.33,
             "Currency": "PTS"
         },
         "^IXIC": {
-            "Price": 24420.18,
+            "Price": 24888.18,
             "Currency": "PTS"
         },
         "^DJI": {
-            "Price": 48973.79,
+            "Price": 49574.63,
             "Currency": "PTS"
         },
         "^SOX": {
-            "Price": 10180.03,
+            "Price": 10194.41,
             "Currency": "PTS"
         },
         "2454": {
@@ -57,39 +57,39 @@
             "Currency": "TWD"
         },
         "SPY": {
-            "Price": 719.14,
+            "Price": 727.39,
             "Currency": "USD"
         },
         "VT": {
-            "Price": 148.04,
+            "Price": 148.24,
             "Currency": "USD"
         },
         "GRAB": {
-            "Price": 2.69,
+            "Price": 2.72,
             "Currency": "USD"
         },
         "AVGO": {
-            "Price": 389.05,
+            "Price": 391.05,
             "Currency": "USD"
         },
         "GOOGL": {
-            "Price": 279.92,
+            "Price": 282.49,
             "Currency": "USD"
         },
         "NVDA": {
-            "Price": 137.77,
+            "Price": 141.22,
             "Currency": "USD"
         },
         "CRWD": {
-            "Price": 241.1,
+            "Price": 255.14,
             "Currency": "USD"
         },
         "PLTR": {
-            "Price": 194.8,
+            "Price": 204.26,
             "Currency": "USD"
         },
         "RBRK": {
-            "Price": 119.68,
+            "Price": 131.25,
             "Currency": "USD"
         }
     },
@@ -102,6 +102,6 @@
         "合計": "214.7 億"
     },
     "metadata": {
-        "UpdateTime": "2026-12-18 14:12:43"
+        "UpdateTime": "2026-12-19 01:51:21"
     }
 }
