@@ -1,7 +1,7 @@
 {
     "stocks": {
         "^TWII": {
-            "Price": 38437.38,
+            "Price": 38898.36,
             "Currency": "PTS"
         },
         "^GSPC": {
@@ -21,39 +21,39 @@
             "Currency": "PTS"
         },
         "2454": {
-            "Price": 3630.0,
+            "Price": 3700.0,
             "Currency": "TWD"
         },
         "6257": {
-            "Price": 136.0,
+            "Price": 138.0,
             "Currency": "TWD"
         },
         "2882": {
-            "Price": 94.2,
+            "Price": 96.0,
             "Currency": "TWD"
         },
         "2887": {
-            "Price": 30.55,
+            "Price": 31.55,
             "Currency": "TWD"
         },
         "2884": {
-            "Price": 38.0,
+            "Price": 38.3,
             "Currency": "TWD"
         },
         "2890": {
-            "Price": 34.5,
+            "Price": 34.95,
             "Currency": "TWD"
         },
         "00878": {
-            "Price": 27.66,
+            "Price": 28.13,
             "Currency": "TWD"
         },
         "00713": {
-            "Price": 59.1,
+            "Price": 58.2,
             "Currency": "TWD"
         },
         "006208": {
-            "Price": 202.55,
+            "Price": 206.05,
             "Currency": "TWD"
         },
         "SPY": {
@@ -102,6 +102,6 @@
         "合計": "214.7 億"
     },
     "metadata": {
-        "UpdateTime": "2026-12-20 13:37:57"
+        "UpdateTime": "2026-12-21 01:47:27"
     }
 }
