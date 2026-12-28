@@ -1,107 +1,107 @@
 {
     "stocks": {
         "^TWII": {
-            "Price": 37752.93,
+            "Price": 37870.34,
             "Currency": "PTS"
         },
         "^GSPC": {
-            "Price": 7430.93,
+            "Price": 7402.54,
             "Currency": "PTS"
         },
         "^IXIC": {
-            "Price": 25187.15,
+            "Price": 24994.62,
             "Currency": "PTS"
         },
         "^DJI": {
-            "Price": 50539.15,
+            "Price": 50496.79,
             "Currency": "PTS"
         },
         "^SOX": {
-            "Price": 9743.25,
+            "Price": 9653.65,
             "Currency": "PTS"
         },
         "2454": {
-            "Price": 3500.0,
+            "Price": 3475.0,
             "Currency": "TWD"
         },
         "6257": {
-            "Price": 126.0,
+            "Price": 126.5,
             "Currency": "TWD"
         },
         "2882": {
-            "Price": 94.0,
+            "Price": 92.9,
             "Currency": "TWD"
         },
         "2887": {
-            "Price": 31.0,
+            "Price": 31.35,
             "Currency": "TWD"
         },
         "2884": {
-            "Price": 35.85,
+            "Price": 36.2,
             "Currency": "TWD"
         },
         "2890": {
-            "Price": 32.05,
+            "Price": 32.2,
             "Currency": "TWD"
         },
         "00878": {
-            "Price": 27.46,
+            "Price": 27.62,
             "Currency": "TWD"
         },
         "00713": {
-            "Price": 57.35,
+            "Price": 57.45,
             "Currency": "TWD"
         },
         "006208": {
-            "Price": 199.3,
+            "Price": 199.9,
             "Currency": "TWD"
         },
         "SPY": {
-            "Price": 740.23,
+            "Price": 737.11,
             "Currency": "USD"
         },
         "VT": {
-            "Price": 150.92,
+            "Price": 150.1,
             "Currency": "USD"
         },
         "GRAB": {
-            "Price": 2.75,
+            "Price": 2.71,
             "Currency": "USD"
         },
         "AVGO": {
-            "Price": 398.38,
+            "Price": 398.02,
             "Currency": "USD"
         },
         "GOOGL": {
-            "Price": 292.91,
+            "Price": 289.64,
             "Currency": "USD"
         },
         "NVDA": {
-            "Price": 141.83,
+            "Price": 139.95,
             "Currency": "USD"
         },
         "CRWD": {
-            "Price": 259.64,
+            "Price": 256.38,
             "Currency": "USD"
         },
         "PLTR": {
-            "Price": 208.16,
+            "Price": 205.76,
             "Currency": "USD"
         },
         "RBRK": {
-            "Price": 142.82,
+            "Price": 141.66,
             "Currency": "USD"
         }
     },
     "institutional_investors": {
-        "自營商(自行買賣)": "14.51 億",
-        "自營商(避險)": "6.18 億",
-        "投信": "-49.9 億",
-        "外資及陸資(不含外資自營商)": "253.0 億",
+        "自營商(自行買賣)": "-3.47 億",
+        "自營商(避險)": "-2.81 億",
+        "投信": "23.44 億",
+        "外資及陸資(不含外資自營商)": "17.06 億",
         "外資自營商": "0.0 億",
-        "合計": "223.79 億"
+        "合計": "34.23 億"
     },
     "metadata": {
-        "UpdateTime": "2026-12-28 02:37:30"
+        "UpdateTime": "2026-12-28 18:01:16"
     }
 }
