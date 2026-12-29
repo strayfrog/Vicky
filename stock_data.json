@@ -1,39 +1,39 @@
 {
     "stocks": {
         "^TWII": {
-            "Price": 37870.34,
+            "Price": 38691.29,
             "Currency": "PTS"
         },
         "^GSPC": {
-            "Price": 7402.54,
+            "Price": 7418.97,
             "Currency": "PTS"
         },
         "^IXIC": {
-            "Price": 24994.62,
+            "Price": 25090.63,
             "Currency": "PTS"
         },
         "^DJI": {
-            "Price": 50496.79,
+            "Price": 50481.92,
             "Currency": "PTS"
         },
         "^SOX": {
-            "Price": 9653.65,
+            "Price": 9825.07,
             "Currency": "PTS"
         },
         "2454": {
-            "Price": 3475.0,
+            "Price": 3655.0,
             "Currency": "TWD"
         },
         "6257": {
-            "Price": 126.5,
+            "Price": 132.0,
             "Currency": "TWD"
         },
         "2882": {
-            "Price": 92.9,
+            "Price": 93.9,
             "Currency": "TWD"
         },
         "2887": {
-            "Price": 31.35,
+            "Price": 31.5,
             "Currency": "TWD"
         },
         "2884": {
@@ -41,27 +41,27 @@
             "Currency": "TWD"
         },
         "2890": {
-            "Price": 32.2,
+            "Price": 32.3,
             "Currency": "TWD"
         },
         "00878": {
-            "Price": 27.62,
+            "Price": 28.2,
             "Currency": "TWD"
         },
         "00713": {
-            "Price": 57.45,
+            "Price": 57.7,
             "Currency": "TWD"
         },
         "006208": {
-            "Price": 199.9,
+            "Price": 203.55,
             "Currency": "TWD"
         },
         "SPY": {
-            "Price": 737.11,
+            "Price": 738.58,
             "Currency": "USD"
         },
         "VT": {
-            "Price": 150.1,
+            "Price": 150.49,
             "Currency": "USD"
         },
         "GRAB": {
@@ -69,27 +69,27 @@
             "Currency": "USD"
         },
         "AVGO": {
-            "Price": 398.02,
+            "Price": 404.12,
             "Currency": "USD"
         },
         "GOOGL": {
-            "Price": 289.64,
+            "Price": 290.16,
             "Currency": "USD"
         },
         "NVDA": {
-            "Price": 139.95,
+            "Price": 141.85,
             "Currency": "USD"
         },
         "CRWD": {
-            "Price": 256.38,
+            "Price": 259.28,
             "Currency": "USD"
         },
         "PLTR": {
-            "Price": 205.76,
+            "Price": 206.82,
             "Currency": "USD"
         },
         "RBRK": {
-            "Price": 141.66,
+            "Price": 143.73,
             "Currency": "USD"
         }
     },
@@ -102,6 +102,6 @@
         "合計": "34.23 億"
     },
     "metadata": {
-        "UpdateTime": "2026-12-28 18:01:16"
+        "UpdateTime": "2026-12-29 04:32:01"
     }
 }
